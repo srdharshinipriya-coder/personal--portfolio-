@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dharshini Priya SR | Portfolio</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7ff;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background: #14213d;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    color: #70d6ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #70d6ff;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.hero {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #14213d, #315b96);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 38px;
+}
+
+.hero span {
+    color: #70d6ff;
+}
+
+.hero p {
+    margin: 15px 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #70d6ff;
+    color: #14213d;
+    padding: 12px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+h2.title {
+    text-align: center;
+    color: #14213d;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.about {
+    text-align: center;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+}
+
+.skills-container,
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+}
+
+.skill, .project, .contact-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.skill:hover, .project:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.project h3 {
+    color: #315b96;
+    margin-bottom: 10px;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact-box {
+    max-width: 600px;
+    margin: auto;
+}
+
+.contact-box a {
+    color: #315b96;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact-box a:hover {
+    text-decoration: underline;
+}
+
+.social-links {
+    margin-top: 15px;
+}
+
+.social-links a {
+    display: inline-block;
+    margin: 8px;
+    padding: 10px 18px;
+    background: #14213d;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    background: #315b96;
+}
+
+footer {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<h2>Dharshini Priya SR.</h2>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+<div>
+
+    <h1>Hello, I'm <span>Dharshini Priya SR</span></h1>
+
+    <h3>Aspiring Software Developer</h3>
+
+    <p>
+        B.Tech Artificial Intelligence and Data Science Student.
+    </p>
+
+    <a href="#about" class="btn">
+        Explore My Portfolio
+    </a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<h2 class="title">About Me</h2>
+
+<p>
+    I am Dharshini Priya SR, an Artificial Intelligence
+    and Data Science student.
+
+    I am interested in Python programming,
+    web development and emerging technologies.
+
+    My goal is to become a skilled software
+    developer and build useful real-world applications.
+</p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="title">My Skills</h2>
+
+<div class="skills-container">
+
+    <div class="skill">HTML5</div>
+
+    <div class="skill">CSS3</div>
+
+    <div class="skill">Python</div>
+
+    <div class="skill">Java</div>
+
+    <div class="skill">C Programming</div>
+
+    <div class="skill">C++</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="title">My Projects</h2>
+
+<div class="projects-container">
+
+    <div class="project">
+
+        <h3>LearnX AI</h3>
+
+        <p>
+            An intelligent learning platform designed
+            to identify student skill gaps and recommend
+            personalized learning paths.
+        </p>
+
+    </div>
+
+    <div class="project">
+
+        <h3>Student Performance Prediction</h3>
+
+        <p>
+            A student performance analysis project
+            using machine learning concepts.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="contact-box">
+
+    <p><b>Name:</b> Dharshini Priya SR</p>
+
+    <p><b>Course:</b> B.Tech AI & DS</p>
+
+    <!-- LINKEDIN -->
+
+    <p>
+        <b>LinkedIn:</b>
+
+        <a href="https://www.linkedin.com/in/dharshinipriya-sr-35305a386"
+        target="_blank"
+        rel="noopener noreferrer">
+
+            Visit My LinkedIn Profile
+
+        </a>
+    </p>
+
+    <!-- GITHUB -->
+
+    <p>
+        <b>GitHub:</b>
+
+        <a href="https://github.com/srdharshinipriya-coder"
+        target="_blank"
+        rel="noopener noreferrer">
+
+            Visit My GitHub Profile
+
+        </a>
+    </p>
+
+    <!-- SOCIAL BUTTONS -->
+
+    <div class="social-links">
+
+        <a href="https://www.linkedin.com/in/dharshinipriya-sr-35305a386"
+        target="_blank"
+        rel="noopener noreferrer">
+
+            LinkedIn
+
+        </a>
+
+        <a href="https://github.com/srdharshinipriya-coder"
+        target="_blank"
+        rel="noopener noreferrer">
+
+            GitHub
+
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 Dharshini Priya SR | Personal Portfolio</p>
+
+<p>Designed with HTML5 and CSS3</p>
+
+</footer>
+
+</body>
+</html>
